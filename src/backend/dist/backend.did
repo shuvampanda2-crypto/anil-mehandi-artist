@@ -1,0 +1,17 @@
+type BookingInquiry = 
+ record {
+   date: text;
+   email: text;
+   firstName: text;
+   id: nat;
+   lastName: text;
+   message: text;
+   phone: text;
+   "service": text;
+   timestamp: int;
+ };
+service : {
+  getInquiries: () -> (vec BookingInquiry) query;
+  submitInquiry: (firstName: text, lastName: text, email: text, phone: 
+   text, "service": text, date: text, message: text) -> (nat);
+}

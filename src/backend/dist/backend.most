@@ -1,0 +1,24 @@
+// Version: 1.0.0
+type BookingInquiry__450314208 =
+  {
+    date : Text;
+    email : Text;
+    firstName : Text;
+    id : Nat;
+    lastName : Text;
+    message : Text;
+    phone : Text;
+    service : Text;
+    timestamp : Int
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+actor {
+  stable inquiries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?BookingInquiry__450314208]];
+      var elementIndex : Nat__490723111
+    };
+  stable var nextId : Nat
+};

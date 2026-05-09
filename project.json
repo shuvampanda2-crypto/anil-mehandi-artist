@@ -1,0 +1,23 @@
+{
+  "overview": "Professional portfolio and booking site for Rahul Mehandi Artist — a henna artist based in Bhubaneswar, Odisha. Features a visual showcase of design styles, an interactive gallery with category filtering, booking form, and full contact information.",
+  "features": [
+    "Mehndi Showcase page with 6 design category tabs",
+    "Gallery page with stats and All/Bridal/Designer/Classic filters",
+    "Service cards: Bridal Elegance, Minimal & Contemporary, Events & Celebrations, Traditional Classics",
+    "Booking form with service selection and date picker",
+    "Artist bio with address and contact details",
+    "Sticky navbar with Call Now button (+91 9776456382)",
+    "Traditional warm brown and golden OKLCH color scheme"
+  ],
+  "category": "portfolio",
+  "tags": [
+    "mehendi",
+    "henna",
+    "portfolio",
+    "booking",
+    "gallery",
+    "artist",
+    "bridal"
+  ],
+  "last_updated": "2026-05-06T14:40:12.371Z"
+}
